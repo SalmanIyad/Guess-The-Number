@@ -1,3 +1,38 @@
 <resources>
-    <string name="app_name">Guess The Number</string>
+     <string name="app_name">Guess The Number</string>
+    <string name="settings_title">Let\'s Guess!</string>
+    
+    <string name="language">🌍 Language</string>
+    <string name="english">English</string>
+    <string name="arabic">Arabic</string>
+
+    <string name="difficulty">⚡ Difficulty</string>
+    <string name="easy">🟢 Easy</string>
+    <string name="medium">🟡 Medium</string>
+    <string name="hard">🔴 Hard</string>
+
+    <string name="start_game">Start Game 🚀</string>
+    <string name="instructions_easy">🟢 Easy - Pick a number between 1 and 10</string>
+    <string name="instructions_medium">🟡 Medium - Pick a number between 1 and 50</string>
+    <string name="instructions_hard">🔴 Hard - Pick a number between 1 and 100</string>
+   
+    <string name="enter_guess">Type your number here…</string>
+    <string name="submit">Verify! 🎯</string>
+    <string name="higher">Too low - aim higher! ⬆️</string>
+    <string name="lower">Too high - go lower! ⬇️</string>
+
+    <string name="correct">🎉 You got it!</string>
+    <string name="error_empty_input">Please enter a number.</string>
+    <string name="settings_saved">Settings saved!</string>
+    <string name="attempts_label">Attempts: %d</string>
+    <string name="attempts_remaining">Remaining: %d</string>
+    
+    <string name="game_over">💀 Out of attempts!</string>
+    <string name="answer_reveal">The number was %d</string>
+    <string name="play_again">Play Again 🔄</string>
+    <string name="good_luck">Good luck, you\'ve got this! 💪</string>
+
+    <string name="main_icon">🎮</string>
+    <string name="main_subtitle">Choose your settings and start guessing!</string>
+
 </resources>

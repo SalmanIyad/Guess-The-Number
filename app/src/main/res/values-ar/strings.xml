@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">تخمين الرقم</string>
+    <string name="settings_title">هيا نُخَمِّن!</string>
+
+    <string name="language">🌍 اللغة</string>
+    <string name="english">الإنجليزية</string>
+    <string name="arabic">العربية</string>
+
+    <string name="difficulty">⚡ مستوى الصعوبة</string>
+    <string name="easy">🟢 سهل</string>
+    <string name="medium">🟡 متوسط</string>
+    <string name="hard">🔴 صعب</string>
+
+    <string name="start_game">ابدأ اللعبة 🚀</string>
+    <string name="instructions_easy">🟢 سهل - اختر رقماً بين 1 و 10</string>
+    <string name="instructions_medium">🟡 متوسط - اختر رقماً بين 1 و 50</string>
+    <string name="instructions_hard">🔴 صعب - اختر رقماً بين 1 و 100</string>
+    <string name="enter_guess">اكتب رقمك هنا…</string>
+
+    <string name="submit">تحقق! 🎯</string>
+    <string name="higher">منخفض - ارفع تخمينك! ⬆️</string>
+    <string name="lower">مرتفع - اخفض تخمينك! ⬇️</string>
+
+    <string name="correct">🎉 أصبت! أحسنت!</string>
+    <string name="error_empty_input">أدخل الرقم أولاً.</string>
+    <string name="settings_saved">تم حفظ الإعدادات!</string>
+
+    <string name="attempts_label">المحاولات: %d</string>
+    <string name="attempts_remaining">متبقي: %d محاولة</string>
+    <string name="game_over">💀 انتهت المحاولات!</string>
+    <string name="answer_reveal">كان الرقم الصحيح هو %d</string>
+    <string name="play_again">العب مرة أخرى 🔄</string>
+    <string name="good_luck">بالتوفيق، أنت قادر على ذلك! 💪</string>
+    
+    <string name="main_icon">🎮</string>
+    <string name="main_subtitle">اختر إعداداتك وابدأ التخمين!</string>
+
+</resources>
